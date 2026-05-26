@@ -1,0 +1,2 @@
+f1,precision,recall,bal_acc,auprc,brier,TP,FP,TN,FN,n_ref_rare,n_query_rare,n_query_total,scvi_epochs,scanvi_epochs,query_epochs,mode,ref_dataset,query_dataset
+0.6985645933014354,0.5447761194029851,0.9733333333333334,0.9852408333722906,0.9228831637958255,0.0029121411498636007,73,61,21330,2,138,75,21466,30,10,0,reference_only,Nawijn_2021,Seibold_2020_10Xv3

@@ -1,0 +1,2 @@
+max  |col_sum - nCount_RNA| = 0.000000
+mean |col_sum - nCount_RNA| = 0.000000000

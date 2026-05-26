@@ -1,0 +1,2 @@
+f1,precision,recall,bal_acc,auprc,brier,TP,FP,TN,FN,n_ref_rare,n_query_rare,n_query_total,scvi_epochs,scanvi_epochs,query_epochs,mode
+0.6158038147138964,0.6647058823529411,0.5736040609137056,0.7778650596195997,0.656668651836377,0.03362236171960831,113,57,3132,84,255,197,3386,100,20,0,reference_only

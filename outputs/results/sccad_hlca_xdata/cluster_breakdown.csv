@@ -1,0 +1,4 @@
+cluster_id,n_cells,n_ionocyte,ionocyte_pct,anomaly_score
+0,128,0,0.0,0.8203125
+1,175,72,0.4114285714285714,0.88
+2,14,0,0.0,0.8571428571428571

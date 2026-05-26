@@ -1,0 +1,2 @@
+f1,precision,recall,bal_acc,auprc,ece,brier,gated_f1,gated_precision,gated_recall,n_ref_rare,n_query_rare,n_query_total,fit_seconds,ref_dataset,query_dataset
+0.6857142857142857,0.5333333333333333,0.96,0.9785274180730213,0.668314450699919,0.003045995863099516,0.003035083178033413,0.6857142857142857,0.5333333333333333,0.96,138,75,21466,805.9,Nawijn_2021,Seibold_2020_10Xv3
